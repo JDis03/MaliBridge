@@ -11,7 +11,8 @@ Usa el driver de la propia GPU del dispositivo, sin instalar ningún driver pers
   <a href="INSTALL.md"><b>Guía de instalación</b></a> ·
   <a href="docs/DEVICES.md"><b>¿Funciona mi dispositivo?</b></a> ·
   <a href="docs/GAMES.md"><b>Juegos</b></a> ·
-  <a href="docs/WOW.es.md"><b>World of Warcraft</b></a>
+  <a href="docs/WOW.es.md"><b>World of Warcraft</b></a> ·
+  <a href="docs/FOREVER.es.md"><b>Classic Forever</b></a>
 </p>
 
 > [!IMPORTANT]
@@ -53,6 +54,7 @@ antes de los juegos. La [guía de instalación](INSTALL.md) (en inglés) tiene t
 | [¿Funciona mi dispositivo?](docs/DEVICES.md) | dispositivos probados y reportados (inglés) |
 | [Juegos](docs/GAMES.md) | resultados de 98 juegos, con fps (inglés) |
 | [World of Warcraft](docs/WOW.es.md) | Retail con Battle.net, cliente ARM64 nativo (probado en un solo dispositivo) |
+| [WoW Classic Forever](docs/FOREVER.es.md) | servidor Classic Forever con su launcher e instalación mínima de 430 MB (probado en un solo dispositivo) |
 | [DXVK para Mali](https://github.com/JDis03/dxvk) | la capa de traducción Direct3D hecha para esto ([Español](https://github.com/JDis03/dxvk/blob/master/README.es.md)) |
 | [Contribuir y upstream](CONTRIBUTING.md) | guía para enviar PRs a este fork y a `ASEbrahim/MaliBridge` |
 

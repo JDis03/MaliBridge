@@ -63,7 +63,7 @@ It runs on the device's own driver, with no custom GPU driver to install.</p>
 > Get DroidDeck Mali from upstream [ASEbrahim/MaliBridge Releases](https://github.com/ASEbrahim/MaliBridge/releases). Copies on other sites
 > can be old or changed. Official [DroidDeck](https://github.com/Droid-Deck/DroidDeck) doesn't include MaliBridge.
 >
-> **About this fork (`JDis03/MaliBridge`):** tracks upstream `ASEbrahim/MaliBridge`, adds Spanish docs ([README.es.md](README.es.md)), the [World of Warcraft ARM64 guide](docs/WOW.md), and pairs with [JDis03/dxvk](https://github.com/JDis03/dxvk) (`v3.1.1-mali-arm64x` COFF-ARM64X DXVK builds). See [CONTRIBUTING.md](CONTRIBUTING.md) for how to contribute and upstream PRs. Note: upstream `v0.5.6` APK is published, while `v0.5.6` C/C++/app source tarballs are still pending upstream.
+> **About this fork (`JDis03/MaliBridge`):** tracks upstream `ASEbrahim/MaliBridge`, adds Spanish docs ([README.es.md](README.es.md)), the [World of Warcraft ARM64 guide](docs/WOW.md), the [WoW Classic Forever guide](docs/FOREVER.md), and pairs with [JDis03/dxvk](https://github.com/JDis03/dxvk) (`v3.1.1-mali-arm64x` COFF-ARM64X DXVK builds). See [CONTRIBUTING.md](CONTRIBUTING.md) for how to contribute and upstream PRs. Note: upstream `v0.5.6` APK is published, while `v0.5.6` C/C++/app source tarballs are still pending upstream.
 
 **[Join the Discord](https://discord.gg/9xC67qTjDq)**: help, news and extras.
 

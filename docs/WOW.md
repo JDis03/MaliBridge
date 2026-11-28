@@ -1,6 +1,6 @@
 # World of Warcraft (Retail) through Battle.net
 
-**English** · [Español](WOW.es.md) · [Back to the README](../README.md)
+**English** · [Español](WOW.es.md) · [Classic Forever](FOREVER.md) · [Back to the README](../README.md)
 
 World of Warcraft Retail runs in DroidDeck Mali through the official **Battle.net** client, using
 Blizzard's own **native ARM64** game executable (`Wow-ARM64.exe`) instead of the x64 one.
