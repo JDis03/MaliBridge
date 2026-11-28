@@ -7,7 +7,7 @@ Mali / Immortalis GPU. You need no PC and you do not copy the 55 GB game: the la
 minimal client (about 430 MB) and the game fetches the rest while you play.
 
 > **Status: tested on one device.** The minimal install was tested from scratch on the device below.
-> Other Mali devices are untested: please report what happens in [#android-support](https://discord.gg/tZ2bMRPUT) (see [Getting help](#getting-help)).
+> Other Mali devices are untested: please report what happens in [#android-support](https://discord.gg/N5TTs6NfBZ) (see [Getting help](#getting-help)).
 > This is an unofficial community build. It is not affiliated with Blizzard, the Classic Forever team,
 > DroidDeck or MaliBridge.
 
@@ -85,7 +85,7 @@ Blizzard's newest build, and the server may not accept it yet.
 
 ## Getting help
 
-Post in [**#android-support**](https://discord.gg/tZ2bMRPUT) on the Classic Forever Discord with:
+Post in [**#android-support**](https://discord.gg/N5TTs6NfBZ) on the Classic Forever Discord with:
 
 1. your phone model, its GPU and RAM, and the Android version;
 2. the DroidDeck Mali version;

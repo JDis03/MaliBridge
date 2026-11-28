@@ -8,7 +8,7 @@ cliente mínimo (unos 430 MB) y el juego baja el resto mientras juegas.
 
 > **Estado: probado en un solo dispositivo.** La instalación mínima se probó desde cero en el
 > dispositivo de abajo. Los demás dispositivos Mali no se han probado: cuéntanos qué te pasa en
-> [#android-support](https://discord.gg/tZ2bMRPUT) (ver [Ayuda](#ayuda)). Es un build no oficial de la comunidad, sin relación con Blizzard, el equipo de
+> [#android-support](https://discord.gg/N5TTs6NfBZ) (ver [Ayuda](#ayuda)). Es un build no oficial de la comunidad, sin relación con Blizzard, el equipo de
 > Classic Forever, DroidDeck ni MaliBridge.
 
 ## Qué descargas
@@ -86,7 +86,7 @@ build más nueva de Blizzard, y puede que el servidor todavía no la acepte.
 
 ## Ayuda
 
-Escribe en [**#android-support**](https://discord.gg/tZ2bMRPUT) del Discord de Classic Forever con:
+Escribe en [**#android-support**](https://discord.gg/N5TTs6NfBZ) del Discord de Classic Forever con:
 
 1. el modelo de tu teléfono, su GPU y su RAM, y la versión de Android;
 2. la versión de DroidDeck Mali;
