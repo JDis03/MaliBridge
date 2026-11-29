@@ -94,8 +94,8 @@ Escribe en [**#android-support**](https://discord.gg/N5TTs6NfBZ) del Discord de 
    captura si puedes.
 
 Si lo que falla es DroidDeck y no el juego, usa además **Send logs to MaliBridge** (en **Setup >
-Diagnostics**, en la pantalla final o en el menú lateral). Publica el código corto que recibes en
-**#help** del [Discord](https://discord.gg/9xC67qTjDq) de MaliBridge.
+Diagnostics**, en la pantalla final o en el menú lateral) y añade el código corto que recibes a tu
+mensaje en [#android-support](https://discord.gg/N5TTs6NfBZ).
 
 ## Créditos
 

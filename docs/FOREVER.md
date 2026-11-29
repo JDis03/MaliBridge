@@ -93,8 +93,8 @@ Post in [**#android-support**](https://discord.gg/N5TTs6NfBZ) on the Classic For
    with a screenshot if you can.
 
 If DroidDeck itself fails, not the game, also use **Send logs to MaliBridge** (in **Setup >
-Diagnostics**, on the end screen or in the side menu). Post the short code you get in
-MaliBridge's [Discord](https://discord.gg/9xC67qTjDq) **#help**.
+Diagnostics**, on the end screen or in the side menu) and add the short code you get to your post in
+[#android-support](https://discord.gg/N5TTs6NfBZ).
 
 ## Credits
 
